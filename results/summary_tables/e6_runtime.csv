@@ -1,0 +1,13 @@
+operation,mean_ms,std_ms,unit
+"MLP forward pass (batch = 1, float32)",0.28464249997796287,0.10740625747367753,per inference
+"MLP forward pass (batch = 256, float32)",0.516524999993635,0.11335167081079096,per batch
+"MLP forward pass (batch = 1, INT8 dynamic)",1.0576329999958034,0.20314242198985014,per inference
+"KernelSHAP, CH training path (50 inst., nsamples = 50)",1428.5313666665995,,per call (50 instances)
+"KernelSHAP, triage path (1 inst., nsamples = 100)",32.048166666754696,,per call (1 instances)
+"ESI@5 (B = 50, n = 50 instances)",5.667730000095617,0.7734651446541239,per call
+"ESI@5 (B = 50, n = 1000 instances)",12.114829999973153,1.5353781168180818,per call
+"ESI@5 (B = 100, n = 1000 instances)",26.111370000126044,2.988644923640033,per call
+"ESI@5 (B = 500, n = 1000 instances)",279.46285999987595,29.385579334500793,per call
+Laplace DP perturbation (50 x 18 matrix),0.06873300009374361,0.019530857862280468,per call
+"FedAvg aggregation (C = 10 clients, 11,013 params)",6.949088000019401,0.9521407682264865,per round
+"FedProx local epoch (27,000 samples, batch 512)",890.8995000001596,7.8004025288035805,per epoch

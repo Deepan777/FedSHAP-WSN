@@ -1,0 +1,19 @@
+# Data and large generated artifacts (not tracked; see README for provenance)
+*.npy
+*.npz
+*.pkl
+*.pt
+*.pth
+processed_data/
+models/
+figures/*.png
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,144 @@
+{
+  "explainers": [
+    {
+      "explainer": "KernelSHAP",
+      "n_instances": 1000,
+      "runtime_s": 38.0267659000001,
+      "runtime_ms_per_instance": 38.0267659000001,
+      "esi_at_5": 1.0,
+      "esi_at_5_std": 0.0,
+      "esi_at_5_ci_lo": 1.0,
+      "esi_at_5_ci_hi": 1.0,
+      "esi_at_10": 0.863648732220161,
+      "top5_jaccard_vs_kernelshap": 1.0,
+      "spearman_vs_kernelshap": 1.0,
+      "top5_features": [
+        "Is_CH",
+        "SCH_S",
+        "Data_Sent_To_BS",
+        "dist_CH_To_BS",
+        "ADV_S"
+      ]
+    },
+    {
+      "explainer": "DeepSHAP",
+      "n_instances": 1000,
+      "runtime_s": 42.185988799999905,
+      "runtime_ms_per_instance": 42.185988799999905,
+      "esi_at_5": 0.8628571428571429,
+      "esi_at_5_std": 0.164030858221798,
+      "esi_at_5_ci_lo": 0.8536714147967221,
+      "esi_at_5_ci_hi": 0.8720428709175636,
+      "esi_at_10": 1.0,
+      "top5_jaccard_vs_kernelshap": 0.6666666666666666,
+      "spearman_vs_kernelshap": 0.7853457172342622,
+      "top5_features": [
+        "Is_CH",
+        "Time",
+        "dist_CH_To_BS",
+        "Data_Sent_To_BS",
+        "SCH_S"
+      ]
+    },
+    {
+      "explainer": "GradientSHAP",
+      "n_instances": 1000,
+      "runtime_s": 172.7122300000001,
+      "runtime_ms_per_instance": 172.7122300000001,
+      "esi_at_5": 0.8691156462585035,
+      "esi_at_5_std": 0.16278023178353995,
+      "esi_at_5_ci_lo": 0.8599999532786252,
+      "esi_at_5_ci_hi": 0.8782313392383817,
+      "esi_at_10": 0.9927272727272727,
+      "top5_jaccard_vs_kernelshap": 0.6666666666666666,
+      "spearman_vs_kernelshap": 0.8080495356037152,
+      "top5_features": [
+        "Is_CH",
+        "Time",
+        "dist_CH_To_BS",
+        "Data_Sent_To_BS",
+        "SCH_S"
+      ]
+    },
+    {
+      "explainer": "SamplingSHAP",
+      "n_instances": 300,
+      "runtime_s": 12.928782200000114,
+      "runtime_ms_per_instance": 43.09594066666705,
+      "esi_at_5": 0.9738775510204082,
+      "esi_at_5_std": 0.08958292612158805,
+      "esi_at_5_ci_lo": 0.9688609071575992,
+      "esi_at_5_ci_hi": 0.9788941948832172,
+      "esi_at_10": 1.0,
+      "top5_jaccard_vs_kernelshap": 1.0,
+      "spearman_vs_kernelshap": 0.9587203302373581,
+      "top5_features": [
+        "Is_CH",
+        "Data_Sent_To_BS",
+        "dist_CH_To_BS",
+        "SCH_S",
+        "ADV_S"
+      ]
+    },
+    {
+      "explainer": "IntegratedGradients",
+      "n_instances": 1000,
+      "runtime_s": 1.1297921000000315,
+      "runtime_ms_per_instance": 1.1297921000000315,
+      "esi_at_5": 0.781379980563654,
+      "esi_at_5_std": 0.16855435899636106,
+      "esi_at_5_ci_lo": 0.7719409364598577,
+      "esi_at_5_ci_hi": 0.7908190246674502,
+      "esi_at_10": 0.8905875077303651,
+      "top5_jaccard_vs_kernelshap": 0.42857142857142855,
+      "spearman_vs_kernelshap": 0.8844169246646028,
+      "top5_features": [
+        "Is_CH",
+        "SCH_S",
+        "Data_Sent_To_BS",
+        "Time",
+        "JOIN_R"
+      ]
+    },
+    {
+      "explainer": "PermutationOcclusion",
+      "n_instances": 1000,
+      "runtime_s": 0.2460756999998921,
+      "runtime_ms_per_instance": 0.2460756999998921,
+      "esi_at_5": 0.9736054421768706,
+      "esi_at_5_std": 0.09000840659829822,
+      "esi_at_5_ci_lo": 0.968564971407366,
+      "esi_at_5_ci_hi": 0.9786459129463753,
+      "esi_at_10": 0.7839075210503783,
+      "top5_jaccard_vs_kernelshap": 0.6666666666666666,
+      "spearman_vs_kernelshap": 0.9071207430340558,
+      "top5_features": [
+        "Is_CH",
+        "JOIN_S",
+        "SCH_S",
+        "Data_Sent_To_BS",
+        "ADV_S"
+      ]
+    },
+    {
+      "explainer": "TreeSHAP (RF)",
+      "n_instances": 1000,
+      "runtime_s": 287.0935969000002,
+      "runtime_ms_per_instance": 287.0935969000002,
+      "esi_at_5": 1.0,
+      "esi_at_5_std": 0.0,
+      "esi_at_5_ci_lo": 1.0,
+      "esi_at_5_ci_hi": 1.0,
+      "esi_at_10": 1.0,
+      "top5_jaccard_vs_kernelshap": 0.42857142857142855,
+      "spearman_vs_kernelshap": 0.33952528379772956,
+      "top5_features": [
+        "Is_CH",
+        "ADV_S",
+        "SCH_S",
+        "DATA_S",
+        "Expaned Energy"
+      ]
+    }
+  ]
+}

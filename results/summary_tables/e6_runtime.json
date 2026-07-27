@@ -1,0 +1,93 @@
+{
+  "operations": [
+    {
+      "operation": "MLP forward pass (batch = 1, float32)",
+      "mean_ms": 0.28464249997796287,
+      "std_ms": 0.10740625747367753,
+      "unit": "per inference"
+    },
+    {
+      "operation": "MLP forward pass (batch = 256, float32)",
+      "mean_ms": 0.516524999993635,
+      "std_ms": 0.11335167081079096,
+      "unit": "per batch"
+    },
+    {
+      "operation": "MLP forward pass (batch = 1, INT8 dynamic)",
+      "mean_ms": 1.0576329999958034,
+      "std_ms": 0.20314242198985014,
+      "unit": "per inference"
+    },
+    {
+      "operation": "KernelSHAP, CH training path (50 inst., nsamples = 50)",
+      "mean_ms": 1428.5313666665995,
+      "std_ms": NaN,
+      "unit": "per call (50 instances)"
+    },
+    {
+      "operation": "KernelSHAP, triage path (1 inst., nsamples = 100)",
+      "mean_ms": 32.048166666754696,
+      "std_ms": NaN,
+      "unit": "per call (1 instances)"
+    },
+    {
+      "operation": "ESI@5 (B = 50, n = 50 instances)",
+      "mean_ms": 5.667730000095617,
+      "std_ms": 0.7734651446541239,
+      "unit": "per call"
+    },
+    {
+      "operation": "ESI@5 (B = 50, n = 1000 instances)",
+      "mean_ms": 12.114829999973153,
+      "std_ms": 1.5353781168180818,
+      "unit": "per call"
+    },
+    {
+      "operation": "ESI@5 (B = 100, n = 1000 instances)",
+      "mean_ms": 26.111370000126044,
+      "std_ms": 2.988644923640033,
+      "unit": "per call"
+    },
+    {
+      "operation": "ESI@5 (B = 500, n = 1000 instances)",
+      "mean_ms": 279.46285999987595,
+      "std_ms": 29.385579334500793,
+      "unit": "per call"
+    },
+    {
+      "operation": "Laplace DP perturbation (50 x 18 matrix)",
+      "mean_ms": 0.06873300009374361,
+      "std_ms": 0.019530857862280468,
+      "unit": "per call"
+    },
+    {
+      "operation": "FedAvg aggregation (C = 10 clients, 11,013 params)",
+      "mean_ms": 6.949088000019401,
+      "std_ms": 0.9521407682264865,
+      "unit": "per round"
+    },
+    {
+      "operation": "FedProx local epoch (27,000 samples, batch 512)",
+      "mean_ms": 890.8995000001596,
+      "std_ms": 7.8004025288035805,
+      "unit": "per epoch"
+    }
+  ],
+  "footprints": {
+    "trainable_parameters": 11397,
+    "state_dict_float32_bytes": 53437,
+    "state_dict_int8_bytes": 21141,
+    "shap_matrix_50x18_float32_bytes": 3600,
+    "esi_state_bytes_B50_k5": 500,
+    "uplink_per_round_bytes": 57037,
+    "downlink_per_round_bytes": 45592
+  },
+  "round_breakdown": {
+    "cluster_head_round_ms": 5883.0975996674915,
+    "base_station_round_ms": 12.616818000115018,
+    "esi_share_of_base_station_pct": 44.92202392111821,
+    "esi_share_of_full_round_pct": 0.09613304849215912,
+    "shap_share_of_cluster_head_pct": 24.281959332908894,
+    "training_share_of_cluster_head_pct": 75.71687235398853
+  }
+}

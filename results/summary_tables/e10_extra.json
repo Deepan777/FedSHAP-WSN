@@ -1,0 +1,282 @@
+{
+  "macro": [
+    {
+      "alpha": 0.1,
+      "accuracy": 0.9571928052006753,
+      "macro_precision": 0.7148003008796728,
+      "macro_recall": 0.5998234433398026,
+      "macro_f1": 0.6068249455183994,
+      "mcc": 0.7316751062285274,
+      "macro_auc": 0.9904276547074904
+    },
+    {
+      "alpha": 0.3,
+      "accuracy": 0.9726672072958349,
+      "macro_precision": 0.9165560447220831,
+      "macro_recall": 0.7490447925453898,
+      "macro_f1": 0.7904127486339153,
+      "mcc": 0.8381251856425322,
+      "macro_auc": 0.992597062519622
+    },
+    {
+      "alpha": 0.5,
+      "accuracy": 0.9790484040361069,
+      "macro_precision": 0.9159068788609774,
+      "macro_recall": 0.8477477338461705,
+      "macro_f1": 0.8525338308936151,
+      "mcc": 0.8797096371704826,
+      "macro_auc": 0.9942168721732294
+    },
+    {
+      "alpha": 1.0,
+      "accuracy": 0.9855226598955079,
+      "macro_precision": 0.9184417628991737,
+      "macro_recall": 0.9181985684666948,
+      "macro_f1": 0.9102128816406971,
+      "mcc": 0.917022045579745,
+      "macro_auc": 0.9949598494550799
+    }
+  ],
+  "per_class": [
+    {
+      "alpha": 0.1,
+      "class": "Normal",
+      "recall": 0.9998535270681977,
+      "precision": 0.9754501286081738,
+      "support": 68272
+    },
+    {
+      "alpha": 0.1,
+      "class": "Blackhole",
+      "recall": 0.0,
+      "precision": 0.0,
+      "support": 2152
+    },
+    {
+      "alpha": 0.1,
+      "class": "Grayhole",
+      "recall": 0.861218738992603,
+      "precision": 0.6207159177456207,
+      "support": 2839
+    },
+    {
+      "alpha": 0.1,
+      "class": "Flooding",
+      "recall": 0.23347398030942335,
+      "precision": 0.9822485207100592,
+      "support": 711
+    },
+    {
+      "alpha": 0.1,
+      "class": "TDMA",
+      "recall": 0.9045709703287891,
+      "precision": 0.9955869373345102,
+      "support": 1247
+    },
+    {
+      "alpha": 0.3,
+      "class": "Normal",
+      "recall": 0.9993848136864307,
+      "precision": 0.9904770200040647,
+      "support": 68272
+    },
+    {
+      "alpha": 0.3,
+      "class": "Blackhole",
+      "recall": 0.370817843866171,
+      "precision": 0.9975,
+      "support": 2152
+    },
+    {
+      "alpha": 0.3,
+      "class": "Grayhole",
+      "recall": 0.9390630503698485,
+      "precision": 0.6608824987605354,
+      "support": 2839
+    },
+    {
+      "alpha": 0.3,
+      "class": "Flooding",
+      "recall": 0.5963431786216596,
+      "precision": 0.933920704845815,
+      "support": 711
+    },
+    {
+      "alpha": 0.3,
+      "class": "TDMA",
+      "recall": 0.8396150761828388,
+      "precision": 1.0,
+      "support": 1247
+    },
+    {
+      "alpha": 0.5,
+      "class": "Normal",
+      "recall": 0.9986817436137801,
+      "precision": 0.9969731974440333,
+      "support": 68272
+    },
+    {
+      "alpha": 0.5,
+      "class": "Blackhole",
+      "recall": 0.41403345724907065,
+      "precision": 0.9823594266813671,
+      "support": 2152
+    },
+    {
+      "alpha": 0.5,
+      "class": "Grayhole",
+      "recall": 0.9816836914406482,
+      "precision": 0.6834232466895537,
+      "support": 2839
+    },
+    {
+      "alpha": 0.5,
+      "class": "Flooding",
+      "recall": 0.960618846694796,
+      "precision": 0.9167785234899329,
+      "support": 711
+    },
+    {
+      "alpha": 0.5,
+      "class": "TDMA",
+      "recall": 0.8837209302325582,
+      "precision": 1.0,
+      "support": 1247
+    },
+    {
+      "alpha": 1.0,
+      "class": "Normal",
+      "recall": 0.9985499179751582,
+      "precision": 0.9981113290972445,
+      "support": 68272
+    },
+    {
+      "alpha": 1.0,
+      "class": "Blackhole",
+      "recall": 0.9744423791821561,
+      "precision": 0.7221074380165289,
+      "support": 2152
+    },
+    {
+      "alpha": 1.0,
+      "class": "Grayhole",
+      "recall": 0.7076435364564988,
+      "precision": 0.959866220735786,
+      "support": 2839
+    },
+    {
+      "alpha": 1.0,
+      "class": "Flooding",
+      "recall": 0.9873417721518988,
+      "precision": 0.9164490861618799,
+      "support": 711
+    },
+    {
+      "alpha": 1.0,
+      "class": "TDMA",
+      "recall": 0.9230152365677626,
+      "precision": 0.995674740484429,
+      "support": 1247
+    }
+  ],
+  "scaling": [
+    {
+      "axis": "bootstrap_B",
+      "value": 20,
+      "n": 1000,
+      "d": 18,
+      "time_ms": 4.5173666664292496
+    },
+    {
+      "axis": "bootstrap_B",
+      "value": 50,
+      "n": 1000,
+      "d": 18,
+      "time_ms": 10.329233333322918
+    },
+    {
+      "axis": "bootstrap_B",
+      "value": 100,
+      "n": 1000,
+      "d": 18,
+      "time_ms": 18.579466666172568
+    },
+    {
+      "axis": "bootstrap_B",
+      "value": 200,
+      "n": 1000,
+      "d": 18,
+      "time_ms": 48.46010000013242
+    },
+    {
+      "axis": "bootstrap_B",
+      "value": 500,
+      "n": 1000,
+      "d": 18,
+      "time_ms": 204.50969999971372
+    },
+    {
+      "axis": "features_d",
+      "value": 18,
+      "n": 1000,
+      "d": 18,
+      "time_ms": 8.37103333348447
+    },
+    {
+      "axis": "features_d",
+      "value": 36,
+      "n": 1000,
+      "d": 36,
+      "time_ms": 9.572199999941708
+    },
+    {
+      "axis": "features_d",
+      "value": 72,
+      "n": 1000,
+      "d": 72,
+      "time_ms": 13.8947000001887
+    },
+    {
+      "axis": "features_d",
+      "value": 144,
+      "n": 1000,
+      "d": 144,
+      "time_ms": 88.28443333307708
+    },
+    {
+      "axis": "eval_n",
+      "value": 50,
+      "n": 50,
+      "d": 18,
+      "time_ms": 6.009333333471052
+    },
+    {
+      "axis": "eval_n",
+      "value": 200,
+      "n": 200,
+      "d": 18,
+      "time_ms": 6.362033333668175
+    },
+    {
+      "axis": "eval_n",
+      "value": 1000,
+      "n": 1000,
+      "d": 18,
+      "time_ms": 7.772733333695214
+    },
+    {
+      "axis": "eval_n",
+      "value": 5000,
+      "n": 5000,
+      "d": 18,
+      "time_ms": 30.349100000118295
+    },
+    {
+      "axis": "eval_n",
+      "value": 20000,
+      "n": 20000,
+      "d": 18,
+      "time_ms": 352.40120000041014
+    }
+  ]
+}
