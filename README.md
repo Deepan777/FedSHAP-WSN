@@ -1,6 +1,6 @@
 # FedSHAP-WSN
 
-[![DOI](https://img.shields.io/badge/DOI-pending--Zenodo--archival-lightgrey)]()
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21626676.svg)](https://doi.org/10.5281/zenodo.21626676)
 
 Code accompanying:
 
@@ -76,7 +76,7 @@ The WSN-DS dataset (Almomani, I., Al-Kasasbeh, B., AL-Akhras, M., 2016, *Journal
 
 ## Citation
 
-If you use this code, please cite the paper above. A citable software release (with DOI) is available via the archived Zenodo record linked in the manuscript's Data and Code Availability statement.
+If you use this code, please cite the paper above. A citable software release is archived on Zenodo: https://doi.org/10.5281/zenodo.21626676
 
 ## License
 
