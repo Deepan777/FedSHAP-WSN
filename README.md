@@ -1,8 +1,12 @@
 # FedSHAP-WSN
 
+[![DOI](https://img.shields.io/badge/DOI-pending--Zenodo--archival-lightgrey)]()
+
 Code accompanying:
 
 > A. Helen Sharmila, P. Deepanramkumar, "Explanation Stability Assessment for Federated Explainable Intrusion Detection in Wireless Sensor Networks," *Array* (under review, major revision).
+
+Repository: https://github.com/Deepan777/FedSHAP-WSN
 
 FedSHAP-WSN is a federated explainable intrusion detection framework for LEACH-topology wireless sensor networks. Its principal contribution is the **Explanation Stability Index (ESI)**, a bootstrap Jaccard statistic that quantifies whether SHAP feature-attribution rankings are reproducible under resampling, together with an exact chance-level baseline, a $U$-statistic confidence interval, and a distribution-free finite-sample bound. ESI is coupled to a per-class detection threshold and combined with a clipped differentially private SHAP-release mechanism and a leakage-aware evaluation protocol (WSN-DS-LAE) for the WSN-DS benchmark.
 
